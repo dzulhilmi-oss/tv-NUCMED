@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TV Farmasi HPUSM</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #020617;
+    }
+    iframe {
+      position: fixed;
+      top: -36px; /* Tolak banner Google keluar ke atas skrin */
+      left: 0;
+      width: 100vw;
+      height: calc(100vh + 36px); /* Tambah balik tinggi supaya bawah tak terpotong */
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbwr0s4ECJa_rqjHdggvKAx0mVVWCiPCA4O0O68QHWWHeKX-pyNIrhpgLsd6Mp5PXi0m/exec?view=tv1"
+    allow="autoplay; fullscreen">
+  </iframe>
+</body>
+</html>
